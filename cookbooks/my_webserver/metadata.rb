@@ -1,0 +1,7 @@
+name 'my_webserver'
+maintainer 'Your Name'
+maintainer_email 'you@example.com'
+license 'All Rights Reserved'
+description 'Installs/Configures my_webserver'
+version '0.1.0'
+chef_version '>= 16.0'
